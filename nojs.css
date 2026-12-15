@@ -1,0 +1,6 @@
+/* only when scripts are off (loaded inside <noscript>) */
+.nav { display: block; position: static; }
+.hdr-in { flex-wrap: wrap; height: auto; padding: 8px var(--gut); }
+.menu { display: none; }
+.sticky { transform: none; visibility: visible; }
+.dot { background: var(--copper); border-color: var(--copper); color: #fff; }
